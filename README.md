@@ -1,4 +1,4 @@
-# Hi there! 👋 I'm Joseph Chieke (Emeka)
+# Hi there! 👋 I'm Joseph Chieke
 
 **DevOps Engineer** | Cloud Infrastructure Specialist | Automation Enthusiast
 
